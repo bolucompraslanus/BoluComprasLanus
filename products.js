@@ -197,6 +197,22 @@ const products = [
     },
     {
         id: 24,
+        name: 'Balanza inteligente',
+        category: 'Hogar',
+        price: 25000,
+        image: 'https://http2.mlstatic.com/D_NQ_NP_2X_950385-MLA120393657023_102026-F.webp',
+        description: '*Conectividad inalámbrica vía Bluetooth, *Compatible con smartphones Android y iOS, *Pantalla digital integrada de lectura rápida y clara, *Encendido y apagado automático'
+    },
+    {
+        id: 25,
+        name: 'Cobertor de Moto de 2,20m x 1,20m!',
+        category: 'Hogar',
+        price: 15000,
+        image: 'https://http2.mlstatic.com/D_NQ_NP_2X_950385-MLA120393657023_102026-F.webp',
+        description: '*Cobertor para Moto, *Medidas: 220 x 120cm, * No raya - No mancha - No se pega'
+    },
+    {
+        id: 26,
         name: 'Pava Electrica con Corte para Mate Gacyf',
         category: 'hogar',
         price: 25000,
