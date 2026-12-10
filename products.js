@@ -208,7 +208,7 @@ const products = [
         name: 'Cobertor de Moto de 2,20m x 1,20m!',
         category: 'Hogar',
         price: 15000,
-        image: 'https://http2.mlstatic.com/D_NQ_NP_2X_950385-MLA120393657023_102026-F.webp',
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F99720857-6370-46FA-B3F6-7624B79260F9.jpg?alt=media',
         description: '*Cobertor para Moto, *Medidas: 220 x 120cm, * No raya - No mancha - No se pega'
     },
     {
