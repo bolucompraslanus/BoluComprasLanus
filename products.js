@@ -203,14 +203,7 @@ const products = [
         image: 'https://http2.mlstatic.com/D_NQ_NP_2X_950385-MLA120393657023_102026-F.webp',
         description: '*Conectividad inalámbrica vía Bluetooth, *Compatible con smartphones Android y iOS, *Pantalla digital integrada de lectura rápida y clara, *Encendido y apagado automático'
     },
-    {
-        id: 25,
-        name: 'Cobertor de Moto de 2,20m x 1,20m!',
-        category: 'Hogar',
-        price: 15000,
-        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F99720857-6370-46FA-B3F6-7624B79260F9.jpg?alt=media',
-        description: '*Cobertor para Moto, *Medidas: 220 x 120cm, * No raya - No mancha - No se pega'
-    },
+    
     {
         id: 26,
         name: 'Consola Portatil Retro R36S con 20000 Juegos!',
@@ -232,7 +225,7 @@ const products = [
         name: 'Luces Led Navideñas de 8.5m Aitech!',
         category: 'Hogar',
         price: 8000,
-        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F99720857-6370-46FA-B3F6-7624B79260F9.jpg?alt=media',
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F6253A239-6BA2-4B46-874E-7CE85422F4DA.jpg?alt=media',
         description: '*Luces LED Navideñas 8.5 MTS Aitech!, '
     },
     {
