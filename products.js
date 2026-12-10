@@ -213,6 +213,38 @@ const products = [
     },
     {
         id: 26,
+        name: 'Consola Portatil Retro R36S con 20000 Juegos!',
+        category: 'Hogar',
+        price: 77000,
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2FE595ABA2-79E3-4FAE-AD55-1DD3B9D9710F.jpg?alt=media',
+        description: '*Pantalla: 3,5 IPS, 640×480 (4:3). * Procesador: Rockchip RK3326. * Memoria: 1 GB. * Sistema: ArkOS (compatible con AmberELEC y JELOS). * Almacenamiento: microSD 64 GB incluida; admite capacidades mayores. * Batería: 3500 mAh.'
+    },
+    {
+        id: 27,
+        name: 'Cobertor de Moto de 2,20m x 1,20m!',
+        category: 'Hogar',
+        price: 15000,
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F99720857-6370-46FA-B3F6-7624B79260F9.jpg?alt=media',
+        description: '*Cobertor para Moto, *Medidas: 220 x 120cm, * No raya - No mancha - No se pega'
+    },
+    {
+        id: 28,
+        name: 'Luces Led Navideñas de 8.5m Aitech!',
+        category: 'Hogar',
+        price: 8000,
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F99720857-6370-46FA-B3F6-7624B79260F9.jpg?alt=media',
+        description: '*Luces LED Navideñas 8.5 MTS Aitech!, '
+    },
+    {
+        id: 29,
+        name: 'Árbol de Navidad Reforzado de 1.2m Nuevos!',
+        category: 'Hogar',
+        price: 50000,
+        image: 'https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/Iobk17pi7meoHjxdVEM79ySdVj93%2F5EF511EE-37D7-45DA-AF27-AC6BBB593108.jpg?alt=media',
+        description: 'Arbol de Navidad 1.2 MTS 220 Puntas Aitech!, Tipo: pino tradicional, Armado: desarmable, se arma y se guarda facil, Uso: decoracion navidena en hogar, oficina, comercio o local'
+    },
+    {
+        id: 30,
         name: 'Pava Electrica con Corte para Mate Gacyf',
         category: 'hogar',
         price: 25000,
